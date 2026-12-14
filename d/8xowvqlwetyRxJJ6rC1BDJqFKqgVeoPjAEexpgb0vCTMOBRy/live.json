@@ -1,1 +1,1 @@
-{"ok":true,"ts":"2026-12-14T16:48:11.843930+02:00","mode":"PAPER","balance":8887.05,"cash":8887.05,"today_pct":5.32,"multiplier":1.05,"positions":[],"open_count":0,"desk_state":"running"}
+{"ok":true,"ts":"2026-12-14T17:11:11.247914+02:00","mode":"PAPER","balance":8886.1,"cash":8836.1,"today_pct":5.31,"multiplier":1.05,"positions":[{"mint":"CGs9DYomKCS1YevzpmYs2wYRktCqLy5YtKERdgnFiS67","symbol":"NIXY","size_usd":50.0,"tokens":9900990.099009901,"entry_price":5.05e-06,"price":5.05e-06,"opened_at":"2026-12-14T17:11:11.243797+02:00"}],"open_count":1,"desk_state":"running"}
