@@ -1,1 +1,1 @@
-{"ok":true,"ts":"2026-12-14T21:32:58.199650+02:00","mode":"PAPER","balance":8738.84,"cash":8738.84,"today_pct":3.57,"multiplier":1.04,"positions":[],"open_count":0,"desk_state":"running"}
+{"ok":true,"ts":"2026-12-14T21:33:01.616834+02:00","mode":"PAPER","balance":8736.43,"cash":8687.89,"today_pct":3.54,"multiplier":1.04,"positions":[{"mint":"FQvqKKk4XESCKTGRzgFKsXwjivqAjPdSWG9gttuWyqKv","symbol":"PQC","size_usd":50.0,"tokens":2391200.382592061,"entry_price":2.091e-05,"price":2.03e-05,"opened_at":"2026-12-14T21:33:01.610447+02:00"}],"open_count":1,"desk_state":"running"}
