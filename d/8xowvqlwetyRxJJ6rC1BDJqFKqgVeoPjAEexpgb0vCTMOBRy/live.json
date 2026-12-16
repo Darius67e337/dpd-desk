@@ -1,1 +1,1 @@
-{"ok":true,"ts":"2026-12-16T23:40:39.379375+02:00","mode":"PAPER","balance":9372.74,"cash":9319.69,"today_pct":2.95,"multiplier":1.03,"positions":[{"mint":"6E8hG4V3aHjgTXLR2qrXkQFri5KFZXfoxCrgjmx2pump","symbol":"GCM","size_usd":50.0,"tokens":1911314.98470948,"entry_price":2.616e-05,"price":2.776e-05,"opened_at":"2026-12-16T23:30:03.273375+02:00"}],"open_count":1,"desk_state":"running"}
+{"ok":true,"ts":"2026-12-16T23:40:41.259007+02:00","mode":"PAPER","balance":9371.79,"cash":9371.79,"today_pct":2.94,"multiplier":1.03,"positions":[],"open_count":0,"desk_state":"paused"}
